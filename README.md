@@ -19,7 +19,7 @@
 
 ### Random Stats
 
-[![Most used languages](https://readme-stats-divizns-projects.vercel.app/api/top-langs/?username=divizn&layout=donut&langs_count=5&exclude_repo=readme-stats,ai-assignments,legacy-portfolio-site,dotfiles&theme=cobalt&hide_border=true&bg_color=00000000)](https://github.com/anuraghazra/github-readme-stats)
+[![Most used languages](https://readme-stats-divizns-projects.vercel.app/api/top-langs/?username=divizn&layout=donut&langs_count=5&exclude_repo=readme-stats,legacy-portfolio-site,iai&theme=cobalt&hide_border=true&bg_color=00000000)](https://github.com/anuraghazra/github-readme-stats)
 
 ![Profile views](https://komarev.com/ghpvc/?username=divizn)
 
